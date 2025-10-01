@@ -1,11 +1,45 @@
-# Sample Snack app
+# 🚛 Convoi Obstacles – Application mobile (Expo / React Native)
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Cette application est conçue pour accompagner les convois de **transport exceptionnel**.  
+Elle permet de mémoriser et de gérer une liste d’obstacles rencontrés sur un parcours, même **hors connexion**.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+---
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## 📱 Fonctionnalités principales
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+- 📋 **Liste des obstacles** rencontrés (feux tricolores à démonter, routes à couper, PN, etc.)
+- ➕ **Ajout d’un obstacle** via un écran dédié
+- 🗑️ **Suppression d’un obstacle** depuis la liste
+- 📍 **Coordonnées GPS** :
+  - saisie manuelle (latitude / longitude)
+  - récupération automatique via le GPS du téléphone
+- 📸 **Photo de l’obstacle** via l’appareil photo
+- 🌍 **Lien vers Google Maps / Plans** pour localiser l’obstacle (sans composant cartographique)
+- 📞 **Liste fixe de contacts utiles** (ex : chef convoi, mairie)
+- 💾 **Sauvegarde persistante** dans le stockage local du téléphone (AsyncStorage)
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+---
+
+## 🛠️ Technologies
+
+- [Expo](https://expo.dev/)  
+- [React Native](https://reactnative.dev/)  
+- [React Navigation](https://reactnavigation.org/)  
+- [AsyncStorage](https://react-native-async-storage.github.io/async-storage/)  
+- [Expo Location](https://docs.expo.dev/versions/latest/sdk/location/)  
+- [Expo Image Picker](https://docs.expo.dev/versions/latest/sdk/imagepicker/)
+
+---
+
+## 🚀 Utilisation
+
+### Option 1 : via Snack (sans installation)
+1. Ouvrez le projet sur [Snack](https://snack.expo.dev).
+2. Scannez le **QR code** avec l’application **Expo Go** (iOS/Android).
+3. Testez directement sur votre téléphone.
+
+### Option 2 : en local avec Expo CLI
+1. Téléchargez ce projet (`Download ZIP` depuis Snack ou clonez le repo Git).
+2. Installez Expo CLI :
+   ```bash
+   npm install -g expo-cli
