@@ -1,0 +1,40 @@
+{
+  "expo": {
+  "name": "convoi-obstacles",
+  "slug": "convoi-obstacles",
+  "scheme": "convoi-obstacles",
+  "version": "1.0.0",
+  "orientation": "portrait",
+  "icon": "./assets/icon.png",
+  "splash": {
+    "image": "./assets/splash.png",
+    "resizeMode": "contain",
+    "backgroundColor": "#ffffff"
+  },
+  "updates": {
+    "fallbackToCacheTimeout": 0
+  },
+  "assetBundlePatterns": ["**/*"],
+  "ios": {
+    "supportsTablet": true,
+    "infoPlist": {
+      "NSCameraUsageDescription": "L'app a besoin d'accéder à la caméra pour prendre des photos des obstacles.",
+      "NSLocationWhenInUseUsageDescription": "L'app utilise votre localisation pour récupérer les coordonnées d'un obstacle."
+    }
+  },
+  "android": {
+    "adaptiveIcon": {
+      "foregroundImage": "./assets/adaptive-icon.png",
+      "backgroundColor": "#ffffff"
+    },
+  "permissions": [
+    "CAMERA",
+    "ACCESS_FINE_LOCATION",
+    "ACCESS_COARSE_LOCATION"
+  ]
+  },
+  "web": {
+    "favicon": "./assets/favicon.png"
+  }
+  }
+}
